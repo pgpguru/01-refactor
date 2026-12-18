@@ -1,43 +1,36 @@
-# 01 HTML CSS Git: Code Refactor
+# Horiseon Website Refactor
 
-One of the most common tasks for front-end and junior developers is to take existing code and refactor it to either meet a certain set of standards or implement a new technology. Web accessibility is an increasingly important consideration for businesses, ensuring that people with disabilities or socio-economic restrictions have access to their website, and helping them avoid litigation.
+This project is an accessible, semantic version of the website of Horiseon, a digital marketing company. The appearance did not change.
 
-Your task is to refactor an existing webpage to make it accessible. An important rule to follow when working with someone else's code is the Scout Rule:
+> **Context:** I made this project in 2021 as homework for the Columbia Engineering Full Stack Web Development Boot Camp (Unit 01). The boot camp supplied the assignment and some starter code. I do not maintain this project. For my current work, see [pgpguru.github.io](https://pgpguru.github.io/).
 
-> Always leave the code you are editing a little cleaner than you found it.
+## Live demo
 
-To impress clients, you should always go the extra mile and improve their codebase for long term sustainability. Ensure that all links are functioning correctly and clean up the CSS to make it more efficient, consolidating CSS selectors and properties, organizing them to follow the semantic structure of the HTML elements, and including comments before each element or section of the page.
+[https://pgpguru.github.io/01-refactor/](https://pgpguru.github.io/01-refactor/)
 
-## User Story
+## Functions
 
-```
-AS A marketing agency
-I WANT a codebase that follows accessibility standards
-SO THAT our own site is optimized for search engines
-```
+- Uses semantic HTML elements (`header`, `nav`, `section`, `footer`) in place of generic `div` elements.
+- Gives every image an `alt` attribute for screen readers.
+- Puts the CSS selectors in a logical order and removes duplicate rules.
+- Gives the page a descriptive title.
 
-## Acceptance Criteria
+## Technology
 
-```
-GIVEN a webpage meets accessibility standards
-WHEN I view the source code
-THEN I find semantic HTML elements
-WHEN I view the structure of the HTML elements
-THEN I find that the elements follow a logical structure independent of styling and positioning
-WHEN I view the image elements
-THEN I find accessible alt attributes
-WHEN I view the heading attributes
-THEN they fall in sequential order
-WHEN I view the title element
-THEN I find a concise, descriptive title
-```
+| Part | Technology |
+| --- | --- |
+| Page | HTML5 |
+| Style | CSS3 |
 
-## Review
+## Open the project on your computer
 
-You are required to submit the following for review:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/pgpguru/01-refactor.git
+   ```
+2. Go to the project folder:
+   ```bash
+   cd 01-refactor
+   ```
+3. Open `index.html` in a web browser.
 
-* The URL of the deployed application.
-
-* The URL of the GitHub repository. Give the repository a unique name and include a README describing the project.
-
-- - -
